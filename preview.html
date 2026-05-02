@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OYDINOY ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    overflow: hidden;
+}
+
+.container {
+    max-width: 90%;
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.line {
+    font-size: 24px;
+    opacity: 0;
+    animation: fade 12s infinite;
+}
+
+.line:nth-child(2) { animation-delay: 0s; }
+.line:nth-child(3) { animation-delay: 3s; }
+.line:nth-child(4) { animation-delay: 6s; }
+.line:nth-child(5) { animation-delay: 9s; }
+
+@keyframes fade {
+    0% { opacity: 0; transform: translateY(20px); }
+    10% { opacity: 1; transform: translateY(0); }
+    25% { opacity: 1; }
+    35% { opacity: 0; }
+    100% { opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>OYDINOY ❤️</h1>
+
+    <div class="line">Sen mening yuragimdagi eng chiroyli orzusan...</div>
+    <div class="line">Har kuni seni o‘ylab yashayman...</div>
+    <div class="line">Ko‘zlaringda yo‘qolishni xohlayman...</div>
+    <div class="line">Men seni chin dildan sevaman 💖</div>
+</div>
+
+</body>
+</html>
